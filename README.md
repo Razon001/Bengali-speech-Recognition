@@ -3,6 +3,8 @@ A bengali speech recognition model. Here Almost 50,000 Bengali comment was colle
 Models were run in jupyter notebook. 
 
 ##Requirement
+
+
 ** * Anaconda
 
 
