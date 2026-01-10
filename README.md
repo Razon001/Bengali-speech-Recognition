@@ -4,5 +4,9 @@ Models were run in jupyter notebook.
 
 ##Requirement
 ** * Anaconda
+
+
 ** * jupyter Notebook
+
+
 ** * Cuda was required to install for hybrid models
