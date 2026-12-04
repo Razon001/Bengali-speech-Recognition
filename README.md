@@ -12,3 +12,5 @@ Models were run in jupyter notebook.
 
 
 ** * Cuda was required to install for hybrid models
+
+** * Also google service was taken
